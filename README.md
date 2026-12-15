@@ -48,6 +48,10 @@ Pearl Jam\2000 - Live\CD 1\01. Release.mp3
 A cover saved as `folder.jpg` in the album folder is used for all its songs. Albums without a cover get artwork
 drawn from their own sound.
 
+**Fix it inside fuzz.** Hold a song (or right-click) and choose **Edit…**, or tap the pencil at the top of a folder to
+edit all its songs at once: title, artist, album, year, track, genre, file name and cover. Changes are saved in your
+own files, and **Undo** brings the last edit back.
+
 ### Phone and computer together
 
 1. Install fuzz on both, on the same home Wi-Fi.
@@ -92,6 +96,10 @@ Pearl Jam\2000 - Live\CD 1\01. Release.mp3
 
 A capa salva como `folder.jpg` na pasta do disco vale para todas as músicas dele. Disco sem capa ganha um desenho
 feito pelo próprio som.
+
+**Arrume no próprio fuzz.** Segure uma música (ou clique com o botão direito) e escolha **Edit…**, ou toque no lápis no
+topo de uma pasta para editar todas as músicas dela de uma vez: título, artista, disco, ano, faixa, gênero, nome do
+arquivo e capa. A mudança é gravada nos seus arquivos, e o **Undo** desfaz a última edição.
 
 ### Celular e computador juntos
 
