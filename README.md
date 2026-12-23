@@ -31,7 +31,7 @@ internet, no ads and no tracking ([privacy policy](https://guilherme-filardi.git
    Add folder. fuzz reads the folder in the background, so you can start playing right away.
 2. **Browse.** Folders, Songs and Playlists are the tabs; Albums and Artists can be turned on in Settings → Library.
    Every list has Play, Shuffle and Sort.
-3. **Queue.** Hold a song (or right-click) for Play next, Add to queue, Add to playlist and Favorites. The Up next
+3. **Queue.** Hold a song (or right-click) for Add to queue, Add to playlist and Favorites. The Queue
    button shows the whole queue: drag to reorder, swipe to remove.
 4. **Sound.** Settings → Sound: volume leveling (Quiet, Normal, Loud), gapless albums, crossfade and a 10-band
    equalizer. With everything off, you hear the file exactly as it is.
@@ -80,8 +80,8 @@ anúncios nem rastreamento ([política de privacidade](https://guilherme-filardi
    Library → Add folder. O fuzz lê a pasta por trás, e já dá para tocar.
 2. **Navegue.** As abas são Folders, Songs e Playlists; Albums e Artists se ligam em Settings → Library. Toda lista
    tem Play, Shuffle e Sort.
-3. **Fila.** Segure uma música (ou clique com o botão direito) para Play next, Add to queue, Add to playlist e
-   Favorites. O botão Up next mostra a fila inteira: arraste para reordenar, deslize para tirar.
+3. **Fila.** Segure uma música (ou clique com o botão direito) para Add to queue, Add to playlist e
+   Favorites. O botão Queue mostra a fila inteira: arraste para reordenar, deslize para tirar.
 4. **Som.** Settings → Sound: o nível de volume (Quiet, Normal, Loud), o disco sem pausa, a transição gradual e o
    equalizador de 10 faixas. Com tudo desligado, você ouve o arquivo exatamente como ele é.
 
