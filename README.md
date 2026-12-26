@@ -14,7 +14,7 @@ Sua música, bem tocada. Sem internet, sem conta, sem anúncios.</p>
 
 ## English
 
-fuzz plays the MP3, FLAC and WAV files you already have. Nothing leaves your devices: there is no account, no
+fuzz plays the MP3, FLAC and WAV files you already have. fuzz itself sends nothing to anyone: no account, no
 internet, no ads and no tracking ([privacy policy](https://guilherme-filardi.github.io/fuzz-player/privacy.html)).
 
 ### Install on Windows
@@ -63,7 +63,7 @@ own files, and **Undo** brings the last edit back.
 
 ## Português
 
-O fuzz toca os arquivos MP3, FLAC e WAV que você já tem. Nada sai dos seus aparelhos: não tem conta, internet,
+O fuzz toca os arquivos MP3, FLAC e WAV que você já tem. O fuzz não envia nada a ninguém: não tem conta, internet,
 anúncios nem rastreamento ([política de privacidade](https://guilherme-filardi.github.io/fuzz-player/privacy.html)).
 
 ### Instalar no Windows
