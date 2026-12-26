@@ -29,7 +29,7 @@ internet, no ads and no tracking ([privacy policy](https://guilherme-filardi.git
 
 1. **Pick your music folder.** On first launch, fuzz asks for it. To add more folders later: Settings → Library →
    Add folder. fuzz reads the folder in the background, so you can start playing right away.
-2. **Browse.** Folders, Songs and Playlists are the tabs; Albums and Artists can be turned on in Settings → Library.
+2. **Browse.** Folders, Artists, Albums, Playlists and Songs are the tabs; Artists, Albums and Songs can be turned off in Settings → Library.
    Every list has Play, Shuffle and Sort.
 3. **Queue.** Hold a song (or right-click) for Add to queue, Add to playlist and Favorites. The Queue
    button shows the whole queue: drag to reorder, swipe to remove.
